@@ -5,6 +5,15 @@
 # Código Fuente: autoría propia
 # =========================================================
 
+# -----------------------------------------------------------------------------
+# Problema 3: Control de inventario y reabastecimiento
+# Entrada: Matriz con filas [Código, Nombre, Stock actual, Stock mínimo].
+# Regla:
+#   - Si stock_actual < stock_minimo -> pedir (stock_minimo - stock_actual)
+#   - Si stock_actual >= stock_minimo -> pedir 0
+# Salida: Lista con el nombre de cada artículo y la cantidad a solicitar.
+# -----------------------------------------------------------------------------
+
 
 # Función que calcula la cantidad de artículos que se deben solicitar
 def calcular_pedido(stock_actual, stock_minimo):
